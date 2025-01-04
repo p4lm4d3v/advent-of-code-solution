@@ -120,3 +120,4 @@ Invoke -path y$year {
 
 Set-Location -Path y$year
 Set-Location -Path d$day
+l
