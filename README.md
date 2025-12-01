@@ -1,46 +1,37 @@
 # Advent of Code Solutions
-  
-  - Made by **```p4lm4d3v```**
+- Made by `p4lm4d3v`.
 
 # Description
-  
-  - My **[advent of code](https://adventofcode.com/)** solutions. 
+- My [advent of code](https://adventofcode.com/) solutions.
 
 # Languages
-  
-  ### [Rust](https://www.rust-lang.org/)
-  
-  - **[2015](https://github.com/p4lm4d3v/advent-of-code/tree/main/Rust/year-2015)**
-    - **Days**: 
-    [1](https://github.com/p4lm4d3v/advent-of-code/tree/main/Rust/year-2015/day-1),
-    [2](https://github.com/p4lm4d3v/advent-of-code/tree/main/Rust/year-2015/day-2),
-    [3](https://github.com/p4lm4d3v/advent-of-code/tree/main/Rust/year-2015/day-3),
-    [4](https://github.com/p4lm4d3v/advent-of-code/tree/main/Rust/year-2015/day-4),
-    [5](https://github.com/p4lm4d3v/advent-of-code/tree/main/Rust/year-2015/day-5),
-    [6](https://github.com/p4lm4d3v/advent-of-code/tree/main/Rust/year-2015/day-6),
-    [9](https://github.com/p4lm4d3v/advent-of-code/tree/main/Rust/year-2015/day-9),
-    [12](https://github.com/p4lm4d3v/advent-of-code/tree/main/Rust/year-2015/day-12)
-  - **[2023](https://github.com/p4lm4d3v/advent-of-code/tree/main/Rust/year-2023)**
-    - **Days**: 
-    [1](https://github.com/p4lm4d3v/advent-of-code/tree/main/Rust/year-2023/day-1),
-    [2](https://github.com/p4lm4d3v/advent-of-code/tree/main/Rust/year-2023/day-2),
-    [3](https://github.com/p4lm4d3v/advent-of-code/tree/main/Rust/year-2023/day-3),
-    [4](https://github.com/p4lm4d3v/advent-of-code/tree/main/Rust/year-2023/day-4),
-    [5](https://github.com/p4lm4d3v/advent-of-code/tree/main/Rust/year-2023/day-5),
-    [6](https://github.com/p4lm4d3v/advent-of-code/tree/main/Rust/year-2023/day-6),
-    [7](https://github.com/p4lm4d3v/advent-of-code/tree/main/Rust/year-2023/day-7),
-    [8](https://github.com/p4lm4d3v/advent-of-code/tree/main/Rust/year-2023/day-8),
-    [9](https://github.com/p4lm4d3v/advent-of-code/tree/main/Rust/year-2023/day-9),
-    [10](https://github.com/p4lm4d3v/advent-of-code/tree/main/Rust/year-2023/day-10),
-    [11](https://github.com/p4lm4d3v/advent-of-code/tree/main/Rust/year-2023/day-11),
-    [19](https://github.com/p4lm4d3v/advent-of-code/tree/main/Rust/year-2023/day-19)
 
-  ### [C#](https://learn.microsoft.com/en-us/dotnet/csharp/)
+## Rust
 
-  - **[2015](https://github.com/p4lm4d3v/advent-of-code/tree/main/C%23/year-2015)**
-    - **Days**: 
-    [1](https://github.com/p4lm4d3v/advent-of-code/tree/main/C%23/year-2015/day-1), 
-    [3](https://github.com/p4lm4d3v/advent-of-code/tree/main/C%23/year-2015/day-3), 
-    [4](https://github.com/p4lm4d3v/advent-of-code/tree/main/C%23/year-2015/day-4), 
-    [5](https://github.com/p4lm4d3v/advent-of-code/tree/main/C%23/year-2015/day-5), 
-    [6](https://github.com/p4lm4d3v/advent-of-code/tree/main/C%23/year-2015/day-6)
+- 2015
+	- Day 1: Parts 1 & 2 
+	- Day 2: Parts 1 & 2 	
+	- Day 3: Parts 1 & 2 
+	- Day 4: Parts 1 & 2 
+	- Day 5: Parts 1 & 2
+	
+- 2024
+	- Day 1: Parts 1 & 2
+	- Day 2: Parts 1 & 2
+	- Day 3: Parts 1 & 2
+	- Day 4: Parts 1 & 2
+	- Day 5: Parts 1 & 2
+	- Day 6: Parts 1 & 2
+	- Day 7: Parts 1 & 2
+	
+- 2025
+	- Day 1: Parts 1 & 2
+
+## C#
+
+- 2015
+	- Day 1: Parts 1 & 2
+	- Day 3: Parts 1 & 2
+	- Day 4: Parts 1 & 2
+	- Day 5: Parts 1 & 2
+	- Day 6:  Parts 1 & 2
