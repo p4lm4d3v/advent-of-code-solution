@@ -1,0 +1,11 @@
+[package]
+name = "d2"
+version = "0.1.0"
+
+[[bin]]
+name = "part1"
+path = "part1/src/main.rs"
+
+[[bin]]
+name = "part2"
+path = "part2/src/main.rs"
